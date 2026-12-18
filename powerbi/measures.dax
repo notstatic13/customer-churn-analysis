@@ -1,0 +1,9 @@
+Total Customers = COUNTROWS(churn_clean)
+Churned Customers = CALCULATE([Total Customers], churn_clean[Churn] = "Yes")
+Churn Rate = DIVIDE([Churned Customers], [Total Customers])
+Retention Rate = 1 - [Churn Rate]
+Average Tenure = AVERAGE(churn_clean[tenure])
+Revenue At Risk = CALCULATE(SUM(churn_clean[MonthlyCharges]), churn_clean[Churn] = "Yes")
+Avg Total Billed = AVERAGE(churn_clean[TotalCharges])
+High Risk Customers = COUNTROWS(high_risk_customers)
+High Risk Monthly Charges = SUM(high_risk_customers[MonthlyCharges])

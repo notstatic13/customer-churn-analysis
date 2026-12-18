@@ -1,0 +1,545 @@
+customerID,ChurnProbability,tenure,Contract,InternetService,TechSupport,MonthlyCharges,RecommendedAction
+5150-ITWWB,0.848,3,Month-to-month,Fiber optic,No,94.85,Onboarding call
+2545-EBUPK,0.837,2,Month-to-month,Fiber optic,No,84.05,Onboarding call
+6350-XFYGW,0.817,4,Month-to-month,Fiber optic,No,94.75,Onboarding call
+8161-QYMTT,0.809,7,Month-to-month,Fiber optic,No,94.1,Onboarding call
+4115-NZRKS,0.807,7,Month-to-month,Fiber optic,No,89.15,Onboarding call
+3489-HHPFY,0.807,2,Month-to-month,Fiber optic,No,84.05,Onboarding call
+0187-QSXOE,0.807,7,Month-to-month,Fiber optic,No,89.0,Onboarding call
+4847-TAJYI,0.806,6,Month-to-month,Fiber optic,No,89.35,Onboarding call
+7577-SWIFR,0.806,1,Month-to-month,Fiber optic,No,89.25,Onboarding call
+3320-VEOYC,0.806,14,Month-to-month,Fiber optic,No,95.6,Offer annual contract
+6969-MVBAI,0.804,9,Month-to-month,Fiber optic,No,90.1,Onboarding call
+5935-FCCNB,0.803,17,Month-to-month,Fiber optic,No,94.2,Offer annual contract
+7668-XCFYV,0.798,17,Month-to-month,Fiber optic,No,92.55,Offer annual contract
+3452-GWUIN,0.794,19,Month-to-month,Fiber optic,No,94.95,Offer annual contract
+0021-IKXGC,0.793,1,Month-to-month,Fiber optic,No,72.1,Onboarding call
+6630-UJZMY,0.793,4,Month-to-month,Fiber optic,No,83.25,Onboarding call
+0916-QOFDP,0.792,14,Month-to-month,Fiber optic,No,95.8,Offer annual contract
+7225-CBZPL,0.789,17,Month-to-month,Fiber optic,No,94.8,Offer annual contract
+4927-WWOOZ,0.789,2,Month-to-month,Fiber optic,No,91.45,Onboarding call
+4912-PIGUY,0.788,1,Month-to-month,Fiber optic,No,84.6,Onboarding call
+1197-BVMVG,0.784,4,Month-to-month,Fiber optic,No,74.45,Onboarding call
+7398-SKNQZ,0.783,3,Month-to-month,Fiber optic,No,94.9,Onboarding call
+8739-XNIKG,0.779,5,Month-to-month,Fiber optic,No,84.0,Onboarding call
+9290-SHCMB,0.778,13,Month-to-month,Fiber optic,No,96.85,Offer annual contract
+5956-YHHRX,0.774,21,Month-to-month,Fiber optic,No,104.35,Offer annual contract
+3318-NMQXL,0.773,3,Month-to-month,Fiber optic,No,92.0,Onboarding call
+4273-MBHYA,0.772,1,Month-to-month,Fiber optic,No,89.35,Onboarding call
+1941-HOSAM,0.768,1,Month-to-month,Fiber optic,No,90.1,Onboarding call
+3292-PBZEJ,0.768,11,Month-to-month,Fiber optic,Yes,111.4,Onboarding call
+2077-MPJQO,0.766,7,Month-to-month,Fiber optic,No,75.4,Onboarding call
+9334-GWGOW,0.764,7,Month-to-month,Fiber optic,No,74.85,Onboarding call
+8622-ZLFKO,0.764,6,Month-to-month,Fiber optic,No,90.75,Onboarding call
+6229-LSCKB,0.763,6,Month-to-month,Fiber optic,No,79.7,Onboarding call
+8242-SOQUO,0.76,5,Month-to-month,Fiber optic,No,84.7,Onboarding call
+3878-AVSOQ,0.758,1,Month-to-month,Fiber optic,No,71.25,Onboarding call
+2123-AGEEN,0.758,7,Month-to-month,Fiber optic,No,84.35,Onboarding call
+9957-YODKZ,0.757,6,Month-to-month,Fiber optic,No,80.8,Onboarding call
+7439-DKZTW,0.756,1,Month-to-month,Fiber optic,No,80.55,Onboarding call
+9094-AZPHK,0.755,15,Month-to-month,Fiber optic,No,100.15,Offer annual contract
+4090-KPJIP,0.75,3,Month-to-month,Fiber optic,No,74.95,Onboarding call
+7044-YAACC,0.747,4,Month-to-month,Fiber optic,No,70.2,Onboarding call
+3096-GKWEB,0.746,18,Month-to-month,Fiber optic,No,94.75,Offer annual contract
+1173-XZPYF,0.744,11,Month-to-month,Fiber optic,No,89.2,Onboarding call
+9605-WGJVW,0.743,1,Month-to-month,Fiber optic,No,70.2,Onboarding call
+7145-FEJWU,0.743,12,Month-to-month,Fiber optic,No,105.3,Onboarding call
+8087-LGYHQ,0.742,9,Month-to-month,Fiber optic,No,94.05,Onboarding call
+7402-EYFXX,0.742,26,Month-to-month,Fiber optic,No,93.6,Offer annual contract
+5995-SNNEW,0.741,23,Month-to-month,Fiber optic,No,104.45,Offer annual contract
+2215-ZAFGX,0.741,9,Month-to-month,Fiber optic,No,85.5,Onboarding call
+3462-BJQQA,0.741,6,Month-to-month,Fiber optic,No,89.75,Onboarding call
+4234-XTNEA,0.741,2,Month-to-month,Fiber optic,No,79.95,Onboarding call
+6734-GMPVK,0.741,5,Month-to-month,Fiber optic,No,105.3,Onboarding call
+1452-VOQCH,0.739,1,Month-to-month,Fiber optic,No,75.1,Onboarding call
+7858-GTZSP,0.738,12,Month-to-month,Fiber optic,No,86.55,Onboarding call
+9402-ORRAH,0.738,15,Month-to-month,Fiber optic,No,91.5,Offer annual contract
+5348-CAGXB,0.738,12,Month-to-month,Fiber optic,No,89.55,Onboarding call
+6986-IXNDM,0.736,14,Month-to-month,Fiber optic,No,92.9,Offer annual contract
+1200-TUZHR,0.735,8,Month-to-month,Fiber optic,No,85.2,Onboarding call
+9603-OAIHC,0.732,1,Month-to-month,Fiber optic,No,70.05,Onboarding call
+6583-KQJLK,0.732,15,Month-to-month,Fiber optic,No,94.65,Offer annual contract
+3422-GALYP,0.731,2,Month-to-month,Fiber optic,No,79.45,Onboarding call
+1960-UYCNN,0.731,10,Month-to-month,Fiber optic,No,95.25,Onboarding call
+6407-UTSLV,0.729,2,Month-to-month,Fiber optic,No,83.8,Onboarding call
+2235-DWLJU,0.729,6,Month-to-month,DSL,No,44.4,Onboarding call
+9919-KNPOO,0.729,21,Month-to-month,Fiber optic,No,94.3,Offer annual contract
+6357-JJPQT,0.729,3,Month-to-month,Fiber optic,No,80.5,Onboarding call
+4884-ZTHVF,0.728,8,Month-to-month,Fiber optic,No,87.1,Onboarding call
+1628-BIZYP,0.726,1,Month-to-month,Fiber optic,No,85.0,Onboarding call
+2688-BHGOG,0.726,9,Month-to-month,Fiber optic,No,79.55,Onboarding call
+4395-PZMSN,0.725,5,Month-to-month,Fiber optic,No,85.55,Onboarding call
+2789-HQBOU,0.725,3,Month-to-month,Fiber optic,No,80.35,Onboarding call
+8875-AKBYH,0.725,20,Month-to-month,Fiber optic,No,84.35,Offer annual contract
+5288-AHOUP,0.725,11,Month-to-month,Fiber optic,No,78.5,Onboarding call
+4749-OJKQU,0.724,4,Month-to-month,Fiber optic,No,75.65,Onboarding call
+3338-CVVEH,0.724,12,Month-to-month,Fiber optic,No,94.55,Onboarding call
+8775-ERLNB,0.724,1,Month-to-month,Fiber optic,No,74.3,Onboarding call
+1393-IMKZG,0.723,1,Month-to-month,Fiber optic,Yes,95.85,Onboarding call
+0840-DFEZH,0.723,7,Month-to-month,Fiber optic,No,75.35,Onboarding call
+2081-VEYEH,0.723,3,Month-to-month,Fiber optic,Yes,107.95,Onboarding call
+3191-CSNMG,0.723,3,Month-to-month,Fiber optic,No,80.7,Onboarding call
+1251-STYSZ,0.723,4,Month-to-month,Fiber optic,No,80.25,Onboarding call
+3629-ZNKXA,0.722,17,Month-to-month,Fiber optic,No,101.8,Offer annual contract
+2880-FPNAE,0.72,2,Month-to-month,Fiber optic,No,74.2,Onboarding call
+6860-YRJZP,0.719,9,Month-to-month,Fiber optic,No,74.05,Onboarding call
+0365-BZUWY,0.719,17,Month-to-month,Fiber optic,No,102.55,Offer annual contract
+5168-MSWXT,0.718,8,Month-to-month,Fiber optic,No,94.75,Onboarding call
+4929-XIHVW,0.718,2,Month-to-month,Fiber optic,No,95.5,Onboarding call
+9279-CJEOJ,0.717,21,Month-to-month,Fiber optic,No,95.4,Offer annual contract
+8107-KNCIM,0.715,14,Month-to-month,Fiber optic,No,75.1,Offer annual contract
+3199-XGZCY,0.715,8,Month-to-month,Fiber optic,No,75.25,Onboarding call
+4298-OYIFC,0.714,15,Month-to-month,Fiber optic,Yes,103.45,Offer annual contract
+4060-LDNLU,0.713,7,Month-to-month,Fiber optic,No,96.2,Onboarding call
+2657-VPXTA,0.712,10,Month-to-month,Fiber optic,No,88.85,Onboarding call
+0644-OQMDK,0.712,4,Month-to-month,Fiber optic,No,70.65,Onboarding call
+3295-YVUSR,0.712,2,Month-to-month,Fiber optic,No,72.6,Onboarding call
+4445-ZJNMU,0.711,9,Month-to-month,Fiber optic,No,99.3,Onboarding call
+6786-OBWQR,0.71,5,Month-to-month,Fiber optic,No,80.85,Onboarding call
+9360-OMDZZ,0.71,24,Month-to-month,Fiber optic,No,94.1,Offer annual contract
+2371-JQHZZ,0.71,24,Month-to-month,Fiber optic,No,93.0,Offer annual contract
+9799-CAYJJ,0.71,2,Month-to-month,Fiber optic,No,69.3,Onboarding call
+2984-AFWNC,0.709,3,Month-to-month,Fiber optic,No,95.4,Onboarding call
+8541-QVFKM,0.708,8,Month-to-month,Fiber optic,No,73.5,Onboarding call
+2876-GZYZC,0.707,13,Month-to-month,Fiber optic,No,85.95,Offer annual contract
+4566-NECEV,0.707,5,Month-to-month,Fiber optic,No,96.55,Onboarding call
+8309-IEYJD,0.705,1,Month-to-month,Fiber optic,No,70.6,Onboarding call
+7392-YYPYJ,0.705,22,Month-to-month,Fiber optic,No,100.65,Offer annual contract
+1016-DJTSV,0.704,8,Month-to-month,Fiber optic,No,69.7,Onboarding call
+4853-OITSN,0.703,5,Month-to-month,Fiber optic,No,89.15,Onboarding call
+6215-NQCPY,0.701,15,Month-to-month,Fiber optic,No,99.7,Offer annual contract
+2754-SDJRD,0.7,8,Month-to-month,Fiber optic,Yes,100.15,Onboarding call
+3030-YDNRM,0.7,8,Month-to-month,Fiber optic,No,74.85,Onboarding call
+7994-UYIVZ,0.699,8,Month-to-month,Fiber optic,No,85.65,Onboarding call
+7206-PQBBZ,0.699,11,Month-to-month,Fiber optic,No,70.2,Onboarding call
+5429-LWCMV,0.698,12,Month-to-month,Fiber optic,No,89.15,Onboarding call
+1219-NNDDO,0.697,9,Month-to-month,Fiber optic,No,76.85,Onboarding call
+5542-TBBWB,0.696,1,Month-to-month,Fiber optic,No,69.9,Onboarding call
+4813-HQMGZ,0.696,8,Month-to-month,Fiber optic,Yes,90.25,Onboarding call
+4482-EWFMI,0.695,2,Month-to-month,Fiber optic,No,69.7,Onboarding call
+8800-JOOCF,0.695,12,Month-to-month,Fiber optic,No,84.05,Onboarding call
+7394-LWLYN,0.695,2,Month-to-month,Fiber optic,No,70.15,Onboarding call
+5928-QLDHB,0.694,9,Month-to-month,Fiber optic,No,76.25,Onboarding call
+7354-OIJLX,0.694,9,Month-to-month,Fiber optic,No,75.85,Onboarding call
+6198-RTPMF,0.692,17,Month-to-month,Fiber optic,No,92.6,Offer annual contract
+2018-QKYGT,0.691,1,Month-to-month,Fiber optic,No,81.05,Onboarding call
+4132-KALRO,0.691,4,Month-to-month,Fiber optic,Yes,100.85,Onboarding call
+9208-OLGAQ,0.69,18,Month-to-month,Fiber optic,No,84.95,Offer annual contract
+1226-IENZN,0.69,16,Month-to-month,Fiber optic,No,78.75,Offer annual contract
+0480-BIXDE,0.69,19,Month-to-month,Fiber optic,No,96.8,Offer annual contract
+2799-ARNLO,0.69,5,Month-to-month,Fiber optic,No,69.35,Onboarding call
+0018-NYROU,0.688,5,Month-to-month,Fiber optic,No,68.95,Onboarding call
+9633-XQABV,0.688,3,Month-to-month,Fiber optic,No,70.25,Onboarding call
+6077-BDPXA,0.688,3,Month-to-month,Fiber optic,No,70.15,Onboarding call
+2107-FBPTK,0.687,30,Month-to-month,Fiber optic,No,104.1,Offer annual contract
+6856-RAURS,0.686,2,Month-to-month,Fiber optic,No,74.9,Onboarding call
+5382-SOYZL,0.685,22,Month-to-month,Fiber optic,No,95.1,Offer annual contract
+5937-EORGB,0.685,15,Month-to-month,Fiber optic,No,96.5,Offer annual contract
+1640-PLFMP,0.683,1,Month-to-month,Fiber optic,No,70.25,Onboarding call
+4633-MKHYU,0.683,9,Month-to-month,Fiber optic,No,88.4,Onboarding call
+7321-VGNKU,0.683,2,Month-to-month,Fiber optic,No,70.35,Onboarding call
+6507-ZJSUR,0.683,23,Month-to-month,Fiber optic,No,90.45,Offer annual contract
+2897-DOVND,0.682,2,Month-to-month,Fiber optic,No,69.8,Onboarding call
+2985-FMWYF,0.682,23,Month-to-month,Fiber optic,No,93.5,Offer annual contract
+9717-QEBGU,0.682,2,Month-to-month,Fiber optic,No,70.3,Onboarding call
+6851-WEFYX,0.682,35,Month-to-month,Fiber optic,No,100.8,Offer annual contract
+8313-NDOIA,0.681,24,Month-to-month,Fiber optic,No,104.15,Offer annual contract
+7465-ZZRVX,0.681,1,Month-to-month,Fiber optic,No,70.35,Onboarding call
+3001-UNBTL,0.68,29,Month-to-month,Fiber optic,No,103.95,Offer annual contract
+3370-HXOPH,0.678,3,Month-to-month,Fiber optic,No,76.1,Onboarding call
+7245-NIIWQ,0.678,3,Month-to-month,Fiber optic,No,69.85,Onboarding call
+0168-XZKBB,0.677,19,Month-to-month,Fiber optic,No,86.85,Offer annual contract
+0722-SVSFK,0.676,7,Month-to-month,Fiber optic,Yes,100.4,Onboarding call
+7823-JSOAG,0.676,3,Month-to-month,Fiber optic,No,74.5,Onboarding call
+8648-PFRMP,0.676,14,Month-to-month,DSL,No,46.35,Offer annual contract
+5760-IFJOZ,0.676,3,Month-to-month,Fiber optic,No,107.95,Onboarding call
+4123-DVHPH,0.674,9,Month-to-month,Fiber optic,No,88.05,Onboarding call
+7363-QTBIW,0.674,9,Month-to-month,Fiber optic,No,79.75,Onboarding call
+0793-TWELN,0.674,4,Month-to-month,Fiber optic,No,80.15,Onboarding call
+8266-VBFQL,0.674,4,Month-to-month,Fiber optic,Yes,90.4,Onboarding call
+2254-DLXRI,0.674,1,Month-to-month,Fiber optic,No,79.15,Onboarding call
+2665-NPTGL,0.672,26,Month-to-month,Fiber optic,No,98.1,Offer annual contract
+9121-PHQSR,0.67,16,Month-to-month,Fiber optic,No,85.05,Offer annual contract
+5339-PXDVH,0.669,4,Month-to-month,Fiber optic,No,90.65,Onboarding call
+0432-CAJZV,0.669,3,Month-to-month,Fiber optic,No,90.7,Onboarding call
+5119-NZPTV,0.668,2,Month-to-month,Fiber optic,No,70.1,Onboarding call
+9547-ITEFG,0.668,9,Month-to-month,Fiber optic,No,102.6,Onboarding call
+1508-DFXCU,0.666,12,Month-to-month,Fiber optic,No,81.45,Onboarding call
+0455-XFASS,0.665,3,Month-to-month,Fiber optic,No,69.55,Onboarding call
+6705-LXORM,0.665,5,Month-to-month,Fiber optic,No,70.05,Onboarding call
+9314-IJWSQ,0.663,14,Month-to-month,Fiber optic,No,84.8,Offer annual contract
+0420-HLGXF,0.663,39,Month-to-month,Fiber optic,No,99.75,Offer annual contract
+6137-NICCO,0.662,6,Month-to-month,Fiber optic,No,94.05,Onboarding call
+0928-XUTSN,0.661,13,Month-to-month,Fiber optic,No,80.5,Offer annual contract
+1028-FFNJK,0.661,30,Month-to-month,Fiber optic,Yes,101.5,Offer annual contract
+8714-CTZJW,0.66,4,Month-to-month,Fiber optic,No,82.85,Onboarding call
+3904-UKFRE,0.66,4,Month-to-month,Fiber optic,No,80.1,Onboarding call
+4770-UEZOX,0.66,2,Month-to-month,Fiber optic,No,74.75,Onboarding call
+1078-TDCRN,0.659,3,Month-to-month,DSL,No,30.75,Onboarding call
+3453-RTHJQ,0.658,6,Month-to-month,Fiber optic,No,69.1,Onboarding call
+6435-SRWBJ,0.658,5,Month-to-month,Fiber optic,Yes,82.75,Onboarding call
+9050-IKDZA,0.658,2,Month-to-month,Fiber optic,No,81.5,Onboarding call
+6918-UMQCG,0.658,5,Month-to-month,Fiber optic,No,80.2,Onboarding call
+3427-GGZZI,0.658,19,Month-to-month,Fiber optic,No,89.1,Offer annual contract
+4480-QQRHC,0.657,8,Month-to-month,Fiber optic,No,74.05,Onboarding call
+5599-HVLTW,0.657,14,Month-to-month,Fiber optic,No,80.35,Offer annual contract
+5947-SGKCL,0.656,15,Month-to-month,Fiber optic,No,105.35,Offer annual contract
+8734-DKSTZ,0.656,10,Month-to-month,Fiber optic,No,85.95,Onboarding call
+3420-YJLQT,0.656,2,Month-to-month,Fiber optic,No,79.55,Onboarding call
+3317-VLGQT,0.655,14,Month-to-month,Fiber optic,No,78.1,Offer annual contract
+4612-SSVHJ,0.655,20,Month-to-month,Fiber optic,No,81.45,Offer annual contract
+8325-QRPZR,0.655,7,Month-to-month,Fiber optic,No,75.15,Onboarding call
+4854-CIDCF,0.654,3,Month-to-month,Fiber optic,No,73.85,Onboarding call
+1754-GKYPY,0.653,22,Month-to-month,Fiber optic,No,89.75,Offer annual contract
+0258-NOKBL,0.653,3,Month-to-month,Fiber optic,No,90.4,Onboarding call
+5117-IFGPS,0.652,29,Month-to-month,Fiber optic,No,84.3,Offer annual contract
+8873-GLDMH,0.652,6,Month-to-month,Fiber optic,No,73.85,Onboarding call
+5216-WASFJ,0.652,31,Month-to-month,Fiber optic,No,84.85,Offer annual contract
+0508-OOLTO,0.652,2,Month-to-month,Fiber optic,No,71.65,Onboarding call
+6198-ZFIOJ,0.65,5,Month-to-month,Fiber optic,No,75.6,Onboarding call
+3855-ONCAR,0.65,4,Month-to-month,Fiber optic,No,78.9,Onboarding call
+5091-HFAZW,0.649,2,Month-to-month,Fiber optic,No,91.15,Onboarding call
+7801-KICAO,0.649,18,Month-to-month,Fiber optic,No,74.15,Offer annual contract
+2809-ZMYOQ,0.648,32,Month-to-month,Fiber optic,No,101.35,Offer annual contract
+7379-FNIUJ,0.646,2,Month-to-month,Fiber optic,No,100.2,Onboarding call
+4686-UXDML,0.646,21,Month-to-month,Fiber optic,No,99.85,Offer annual contract
+4291-SHSBH,0.646,7,Month-to-month,Fiber optic,No,69.55,Onboarding call
+1475-VWVDO,0.645,7,Month-to-month,Fiber optic,No,74.9,Onboarding call
+1689-YQBYY,0.644,12,Month-to-month,Fiber optic,No,76.6,Onboarding call
+5032-MIYKT,0.643,1,Month-to-month,Fiber optic,No,70.7,Onboarding call
+4301-VVZKA,0.643,16,Month-to-month,Fiber optic,No,75.4,Offer annual contract
+0225-ZORZP,0.643,3,Month-to-month,Fiber optic,No,84.3,Onboarding call
+9129-UXERG,0.642,18,Month-to-month,Fiber optic,Yes,103.6,Offer annual contract
+7517-LDMPS,0.642,12,Month-to-month,Fiber optic,No,84.6,Onboarding call
+1379-FRVEB,0.642,15,Month-to-month,Fiber optic,No,91.0,Offer annual contract
+8035-PWSEV,0.641,6,Month-to-month,Fiber optic,Yes,89.25,Onboarding call
+5701-YVSVF,0.641,11,Month-to-month,Fiber optic,Yes,82.9,Onboarding call
+6496-JDSSB,0.641,8,Month-to-month,Fiber optic,No,80.0,Onboarding call
+9696-RMYBA,0.64,5,Month-to-month,Fiber optic,No,80.1,Onboarding call
+5934-RMPOV,0.64,22,Month-to-month,Fiber optic,No,84.75,Offer annual contract
+5628-FCGYG,0.64,21,Month-to-month,Fiber optic,No,84.1,Offer annual contract
+2969-QWUBZ,0.64,2,Month-to-month,DSL,No,51.4,Onboarding call
+2674-MIAHT,0.638,4,Month-to-month,Fiber optic,No,80.3,Onboarding call
+4299-SIMNS,0.638,9,Month-to-month,Fiber optic,No,81.15,Onboarding call
+6267-DCFFZ,0.638,30,Month-to-month,Fiber optic,No,90.05,Offer annual contract
+2038-OEQZH,0.637,4,Month-to-month,Fiber optic,No,86.05,Onboarding call
+7315-WYOAW,0.637,13,Month-to-month,Fiber optic,Yes,100.75,Offer annual contract
+7326-RIGQZ,0.636,6,Month-to-month,Fiber optic,No,69.8,Onboarding call
+6242-MBHPK,0.635,23,Month-to-month,Fiber optic,No,95.1,Offer annual contract
+1641-RQDAY,0.635,32,Month-to-month,Fiber optic,No,100.4,Offer annual contract
+8270-RKSAP,0.634,9,Month-to-month,Fiber optic,No,70.5,Onboarding call
+1077-HUUJM,0.633,7,Month-to-month,Fiber optic,No,71.05,Onboarding call
+1302-UHBDD,0.633,20,Month-to-month,Fiber optic,No,89.95,Offer annual contract
+3223-DWFIO,0.633,4,Month-to-month,Fiber optic,No,69.35,Onboarding call
+1658-TJVOA,0.632,6,Month-to-month,Fiber optic,No,74.1,Onboarding call
+8224-DWCKX,0.631,12,Month-to-month,Fiber optic,No,73.3,Onboarding call
+2262-SLNVK,0.631,1,Month-to-month,Fiber optic,No,70.1,Onboarding call
+9741-YLNTD,0.63,6,Month-to-month,Fiber optic,Yes,87.95,Onboarding call
+5399-ZIMKF,0.629,5,Month-to-month,Fiber optic,No,74.65,Onboarding call
+4521-YEEHE,0.629,18,Month-to-month,Fiber optic,Yes,88.85,Offer annual contract
+0848-ZGQIJ,0.629,16,Month-to-month,Fiber optic,No,94.65,Offer annual contract
+2905-KFQUV,0.628,2,Month-to-month,Fiber optic,No,70.4,Onboarding call
+3703-KBKZP,0.628,16,Month-to-month,Fiber optic,No,74.45,Offer annual contract
+9494-MRNYX,0.626,10,Month-to-month,Fiber optic,No,75.05,Onboarding call
+7928-VJYAB,0.626,11,Month-to-month,Fiber optic,No,90.6,Onboarding call
+0196-JTUQI,0.625,9,Month-to-month,Fiber optic,No,75.2,Onboarding call
+2460-NGXBJ,0.625,11,Month-to-month,Fiber optic,No,75.2,Onboarding call
+9903-LYSAB,0.625,18,Month-to-month,Fiber optic,No,73.15,Offer annual contract
+4059-IIEBK,0.625,7,Month-to-month,Fiber optic,No,78.55,Onboarding call
+3644-QXEHN,0.624,13,Month-to-month,Fiber optic,No,97.0,Offer annual contract
+5043-TRZWM,0.624,1,Month-to-month,Fiber optic,No,75.55,Onboarding call
+6339-YPSAH,0.623,9,Month-to-month,Fiber optic,No,73.8,Onboarding call
+8709-KRDVL,0.623,33,Month-to-month,Fiber optic,No,100.0,Offer annual contract
+5271-DBYSJ,0.622,11,Month-to-month,Fiber optic,No,79.15,Onboarding call
+5652-MSDEY,0.621,10,Month-to-month,Fiber optic,No,75.75,Onboarding call
+0928-JMXNP,0.621,4,Month-to-month,DSL,No,29.9,Onboarding call
+1666-JXLKU,0.621,37,Month-to-month,Fiber optic,No,100.05,Offer annual contract
+1766-GKNMI,0.621,29,Month-to-month,Fiber optic,No,84.9,Offer annual contract
+6645-MXQJT,0.621,2,Month-to-month,Fiber optic,No,97.1,Onboarding call
+6116-RFVHN,0.62,34,Month-to-month,Fiber optic,No,100.45,Offer annual contract
+9617-INGJY,0.62,1,Month-to-month,Fiber optic,No,70.6,Onboarding call
+6833-JMZYP,0.62,15,Month-to-month,Fiber optic,No,94.0,Offer annual contract
+0411-EZJZE,0.619,3,Month-to-month,DSL,No,60.25,Onboarding call
+4559-UWIHT,0.619,14,Month-to-month,Fiber optic,No,82.65,Offer annual contract
+4716-HHKQH,0.619,20,Month-to-month,Fiber optic,Yes,107.05,Offer annual contract
+0315-LVCRK,0.619,11,Month-to-month,Fiber optic,No,84.8,Onboarding call
+0396-YCHWO,0.618,36,Month-to-month,Fiber optic,No,95.4,Offer annual contract
+3411-WLRSQ,0.617,3,Month-to-month,Fiber optic,No,74.6,Onboarding call
+0674-DGMAQ,0.617,32,Month-to-month,Fiber optic,No,93.5,Offer annual contract
+8132-YPVBX,0.616,6,Month-to-month,Fiber optic,No,85.95,Onboarding call
+5442-BHQNG,0.616,2,Month-to-month,Fiber optic,No,70.35,Onboarding call
+2800-VEQXM,0.616,3,Month-to-month,Fiber optic,No,74.75,Onboarding call
+0749-IRGQE,0.616,13,Month-to-month,DSL,No,45.3,Offer annual contract
+0439-IFYUN,0.615,18,Month-to-month,Fiber optic,No,74.7,Offer annual contract
+9167-APMXZ,0.615,22,Month-to-month,Fiber optic,No,84.15,Offer annual contract
+0650-BWOZN,0.615,18,Month-to-month,Fiber optic,No,73.55,Offer annual contract
+7284-BUYEC,0.615,5,Month-to-month,DSL,No,50.95,Onboarding call
+9355-NPPFS,0.615,26,Month-to-month,Fiber optic,No,78.8,Offer annual contract
+2504-DSHIH,0.613,23,Month-to-month,Fiber optic,No,86.8,Offer annual contract
+8104-OSKWT,0.613,12,Month-to-month,Fiber optic,No,79.8,Onboarding call
+2959-FENLU,0.613,9,Month-to-month,Fiber optic,No,85.3,Onboarding call
+5989-PGKJB,0.612,16,Month-to-month,Fiber optic,No,86.25,Offer annual contract
+3951-NJCVI,0.611,42,Month-to-month,Fiber optic,No,95.05,Offer annual contract
+5405-ZMYXQ,0.611,8,Month-to-month,Fiber optic,No,74.6,Onboarding call
+1636-NTNCO,0.61,4,Month-to-month,DSL,No,50.95,Onboarding call
+5692-ICXLW,0.609,31,Month-to-month,Fiber optic,No,90.7,Offer annual contract
+3365-SAIGS,0.609,17,Month-to-month,Fiber optic,No,83.55,Offer annual contract
+7590-VHVEG,0.609,1,Month-to-month,DSL,No,29.85,Onboarding call
+9054-FOWNV,0.609,22,Month-to-month,Fiber optic,No,88.75,Offer annual contract
+7426-RHZGU,0.609,9,Month-to-month,Fiber optic,Yes,95.9,Onboarding call
+3966-HRMZA,0.608,3,Month-to-month,Fiber optic,No,75.05,Onboarding call
+3420-ZDBMA,0.608,5,Month-to-month,Fiber optic,No,71.45,Onboarding call
+0027-KWYKW,0.608,23,Month-to-month,Fiber optic,No,83.75,Offer annual contract
+2739-CACDQ,0.607,17,Month-to-month,Fiber optic,No,82.65,Offer annual contract
+0447-RXSGD,0.607,24,Month-to-month,Fiber optic,No,99.65,Offer annual contract
+2135-DQWAQ,0.607,5,Month-to-month,Fiber optic,No,85.3,Onboarding call
+1932-UEDCX,0.607,33,Month-to-month,Fiber optic,No,100.6,Offer annual contract
+0581-BXBUB,0.605,4,Month-to-month,Fiber optic,No,72.75,Onboarding call
+7072-MBHEV,0.605,11,Month-to-month,Fiber optic,No,78.1,Onboarding call
+3588-WSTTJ,0.605,35,Month-to-month,Fiber optic,No,99.05,Offer annual contract
+7714-YXSMB,0.604,26,Month-to-month,Fiber optic,No,100.5,Offer annual contract
+6030-REHUX,0.604,28,Month-to-month,Fiber optic,Yes,110.85,Offer annual contract
+4983-CCWMC,0.603,3,Month-to-month,Fiber optic,No,69.6,Onboarding call
+3211-AAPKX,0.603,20,Month-to-month,Fiber optic,Yes,98.55,Offer annual contract
+0112-QAWRZ,0.603,16,Month-to-month,Fiber optic,No,90.8,Offer annual contract
+9506-UXUSK,0.602,13,Month-to-month,Fiber optic,No,70.15,Offer annual contract
+2424-WVHPL,0.602,1,Month-to-month,Fiber optic,Yes,74.7,Onboarding call
+3496-LFSZU,0.602,4,Month-to-month,Fiber optic,No,70.5,Onboarding call
+7278-CKDNC,0.602,24,Month-to-month,Fiber optic,No,80.5,Offer annual contract
+4647-MUZON,0.602,18,Month-to-month,Fiber optic,No,95.95,Offer annual contract
+7748-UMTRK,0.601,30,Month-to-month,Fiber optic,Yes,101.3,Offer annual contract
+0620-DLSLK,0.601,13,Month-to-month,Fiber optic,No,81.9,Offer annual contract
+2439-LYPMQ,0.6,38,Month-to-month,Fiber optic,No,102.6,Offer annual contract
+3841-CONLJ,0.598,1,Month-to-month,DSL,No,35.0,Onboarding call
+2824-MYYBN,0.597,37,Month-to-month,Fiber optic,No,95.25,Offer annual contract
+4583-PARNH,0.597,16,Month-to-month,Fiber optic,Yes,91.55,Offer annual contract
+3597-MVHJT,0.596,27,Month-to-month,Fiber optic,No,95.6,Offer annual contract
+8118-TJAFG,0.596,9,Month-to-month,Fiber optic,Yes,101.5,Onboarding call
+9840-EFJQB,0.595,1,Month-to-month,Fiber optic,No,74.35,Onboarding call
+5183-SNMJQ,0.595,10,Month-to-month,Fiber optic,Yes,95.1,Onboarding call
+4029-HPFVY,0.594,3,Month-to-month,Fiber optic,No,70.3,Onboarding call
+7952-OBOYL,0.594,3,Month-to-month,Fiber optic,Yes,89.85,Onboarding call
+1104-TNLZA,0.594,28,Month-to-month,Fiber optic,Yes,105.8,Offer annual contract
+9093-FPDLG,0.594,11,Month-to-month,Fiber optic,Yes,94.2,Onboarding call
+9773-PEQBZ,0.592,10,Month-to-month,Fiber optic,No,79.85,Onboarding call
+8818-DOPVL,0.592,46,Month-to-month,Fiber optic,No,104.45,Offer annual contract
+4450-DLLMH,0.591,2,Month-to-month,Fiber optic,No,71.3,Onboarding call
+4183-MYFRB,0.591,21,Month-to-month,Fiber optic,No,90.05,Offer annual contract
+9796-BPKIW,0.59,8,Month-to-month,Fiber optic,No,69.95,Onboarding call
+3797-FKOGQ,0.59,11,Month-to-month,Fiber optic,No,86.2,Onboarding call
+2187-PKZAY,0.59,12,Month-to-month,Fiber optic,No,79.95,Onboarding call
+2920-RNCEZ,0.589,1,Month-to-month,Fiber optic,No,69.95,Onboarding call
+1580-BMCMR,0.589,19,Month-to-month,Fiber optic,No,87.3,Offer annual contract
+2018-PZKMU,0.588,9,Month-to-month,Fiber optic,Yes,103.1,Onboarding call
+2761-XECQW,0.587,8,Month-to-month,DSL,No,43.35,Onboarding call
+7365-BVCJH,0.587,1,Month-to-month,DSL,No,24.4,Onboarding call
+6923-JHPMP,0.586,2,Month-to-month,Fiber optic,No,80.45,Onboarding call
+0491-KAPQG,0.586,21,Month-to-month,Fiber optic,No,73.7,Offer annual contract
+5044-LRQAQ,0.586,7,Month-to-month,Fiber optic,No,69.2,Onboarding call
+5605-IYGFG,0.586,7,Month-to-month,Fiber optic,No,69.85,Onboarding call
+0921-OHLVP,0.586,22,Month-to-month,Fiber optic,No,83.05,Offer annual contract
+2070-XYMFH,0.586,23,Month-to-month,Fiber optic,No,79.35,Offer annual contract
+8490-BXHEO,0.584,18,Month-to-month,Fiber optic,No,80.55,Offer annual contract
+5533-NHFRF,0.584,7,Month-to-month,DSL,Yes,44.4,Onboarding call
+2325-NBPZG,0.584,3,Month-to-month,Fiber optic,No,74.55,Onboarding call
+0147-ESWWR,0.583,39,Month-to-month,Fiber optic,Yes,101.25,Offer annual contract
+5666-CYCYZ,0.582,24,Month-to-month,Fiber optic,Yes,89.55,Offer annual contract
+1751-NCDLI,0.582,46,Month-to-month,Fiber optic,No,98.85,Offer annual contract
+6818-DJXAA,0.582,10,Month-to-month,Fiber optic,Yes,91.1,Onboarding call
+5879-SESNB,0.582,11,Month-to-month,Fiber optic,No,75.25,Onboarding call
+2080-GKCWQ,0.581,2,Month-to-month,Fiber optic,No,74.95,Onboarding call
+2080-CAZNM,0.58,41,Month-to-month,Fiber optic,No,104.4,Offer annual contract
+8160-HOWOX,0.58,7,Month-to-month,DSL,No,66.85,Onboarding call
+9133-AYJZG,0.578,23,Month-to-month,Fiber optic,No,98.7,Offer annual contract
+5144-TVGLP,0.578,38,Month-to-month,Fiber optic,No,94.75,Offer annual contract
+0093-EXYQL,0.575,40,Month-to-month,Fiber optic,No,91.55,Offer annual contract
+7508-SMHXL,0.575,15,Month-to-month,Fiber optic,No,89.0,Offer annual contract
+6088-BXMRG,0.575,32,Month-to-month,Fiber optic,No,98.85,Offer annual contract
+2603-HVKCG,0.574,31,Month-to-month,Fiber optic,No,101.4,Offer annual contract
+9779-DPNEJ,0.574,22,Month-to-month,Fiber optic,No,80.15,Offer annual contract
+8617-ENBDS,0.574,3,Month-to-month,Fiber optic,No,73.6,Onboarding call
+3196-NVXLZ,0.573,25,Month-to-month,Fiber optic,No,84.6,Offer annual contract
+8630-FJLIB,0.573,18,Month-to-month,Fiber optic,No,69.8,Offer annual contract
+1212-GLHMD,0.573,3,Month-to-month,Fiber optic,No,86.05,Onboarding call
+9365-SRSZE,0.572,27,Month-to-month,Fiber optic,No,70.55,Offer annual contract
+0958-YHXGP,0.572,7,Month-to-month,Fiber optic,No,69.9,Onboarding call
+4815-GBTCD,0.572,4,Month-to-month,DSL,No,25.15,Onboarding call
+3748-FVMZZ,0.572,4,Month-to-month,DSL,Yes,40.05,Onboarding call
+2507-QZPQS,0.571,15,Month-to-month,Fiber optic,Yes,95.7,Offer annual contract
+2692-BUCFV,0.57,29,Month-to-month,Fiber optic,No,101.45,Offer annual contract
+3050-GBUSH,0.57,3,Month-to-month,DSL,No,34.8,Onboarding call
+3916-NRPAP,0.57,3,Month-to-month,Fiber optic,No,85.7,Onboarding call
+8687-BAFGU,0.57,1,Month-to-month,Fiber optic,Yes,74.0,Onboarding call
+4546-FOKWR,0.569,16,Month-to-month,Fiber optic,No,74.75,Offer annual contract
+6559-PDZLR,0.569,26,Month-to-month,Fiber optic,Yes,98.65,Offer annual contract
+2373-NTKOD,0.568,8,Month-to-month,DSL,No,66.25,Onboarding call
+1730-ZMAME,0.568,32,Month-to-month,Fiber optic,No,79.5,Offer annual contract
+0674-EYYZV,0.567,1,Month-to-month,DSL,No,54.65,Onboarding call
+8059-UDZFY,0.567,33,Month-to-month,Fiber optic,No,105.35,Offer annual contract
+9432-VOFYX,0.567,17,Month-to-month,Fiber optic,No,70.8,Offer annual contract
+2041-JIJCI,0.566,5,Month-to-month,DSL,No,64.0,Onboarding call
+3956-MGXOG,0.566,28,Month-to-month,Fiber optic,No,80.6,Offer annual contract
+8695-ARGXZ,0.565,34,Month-to-month,Fiber optic,No,75.55,Offer annual contract
+0248-IPDFW,0.565,1,Month-to-month,DSL,No,50.1,Onboarding call
+6175-IRFIT,0.564,5,Month-to-month,Fiber optic,No,78.75,Onboarding call
+3003-CMDUU,0.564,25,Month-to-month,Fiber optic,Yes,95.15,Offer annual contract
+6103-BOCOU,0.564,26,Month-to-month,Fiber optic,No,80.7,Offer annual contract
+5899-OUVKV,0.563,31,Month-to-month,Fiber optic,No,94.5,Offer annual contract
+6243-OZGFH,0.562,23,Month-to-month,DSL,No,44.95,Offer annual contract
+6719-OXYBR,0.562,15,Month-to-month,Fiber optic,No,85.3,Offer annual contract
+3002-WQZWT,0.562,29,Month-to-month,Fiber optic,No,74.2,Offer annual contract
+1384-RCUXW,0.561,16,Month-to-month,Fiber optic,No,80.55,Offer annual contract
+2740-TVLFN,0.56,1,Month-to-month,DSL,No,50.15,Onboarding call
+0771-WLCLA,0.559,16,Month-to-month,Fiber optic,Yes,112.95,Offer annual contract
+7351-KYHQH,0.559,7,Month-to-month,DSL,No,64.95,Onboarding call
+5022-KVDQT,0.558,27,Month-to-month,Fiber optic,No,81.3,Offer annual contract
+9822-OAOVB,0.558,1,Month-to-month,DSL,No,55.45,Onboarding call
+8189-XRIKE,0.557,32,Month-to-month,Fiber optic,No,90.95,Offer annual contract
+0212-ISBBF,0.557,22,Month-to-month,DSL,No,50.35,Offer annual contract
+5501-TVMGM,0.556,1,Month-to-month,DSL,No,55.25,Onboarding call
+6551-GNYDG,0.556,14,Month-to-month,Fiber optic,No,80.9,Offer annual contract
+3914-FDRHP,0.555,9,Month-to-month,Fiber optic,Yes,86.25,Onboarding call
+4137-BTIKL,0.555,2,Month-to-month,Fiber optic,No,90.75,Onboarding call
+5019-GQVCR,0.555,43,Month-to-month,Fiber optic,No,84.85,Offer annual contract
+0139-IVFJG,0.554,2,Month-to-month,Fiber optic,No,90.35,Onboarding call
+2322-VCZHZ,0.554,23,Month-to-month,Fiber optic,No,90.0,Offer annual contract
+5760-FXFVO,0.554,6,Month-to-month,Fiber optic,No,78.95,Onboarding call
+3771-PZOBW,0.554,20,Month-to-month,Fiber optic,No,90.7,Offer annual contract
+2582-FFFZR,0.553,22,Month-to-month,DSL,No,50.6,Offer annual contract
+1399-UBQIU,0.552,11,Month-to-month,DSL,No,69.35,Onboarding call
+8645-KWHJO,0.552,14,Month-to-month,DSL,Yes,55.0,Offer annual contract
+9058-MJLZC,0.552,24,Month-to-month,Fiber optic,No,94.6,Offer annual contract
+2862-PFNIK,0.551,1,Month-to-month,DSL,No,24.7,Onboarding call
+1307-ATKGB,0.551,24,Month-to-month,Fiber optic,No,89.55,Offer annual contract
+0817-HSUSE,0.55,1,Month-to-month,DSL,Yes,75.5,Onboarding call
+9529-OFXHY,0.55,15,Month-to-month,Fiber optic,No,87.75,Offer annual contract
+7422-WNBTY,0.549,33,Month-to-month,Fiber optic,No,93.35,Offer annual contract
+2697-NQBPF,0.549,34,Month-to-month,Fiber optic,Yes,105.35,Offer annual contract
+3853-LYGAM,0.548,17,Month-to-month,Fiber optic,Yes,95.65,Offer annual contract
+5233-AOZUF,0.547,29,Month-to-month,Fiber optic,No,74.95,Offer annual contract
+4536-PLEQY,0.546,12,Month-to-month,Fiber optic,No,85.05,Onboarding call
+8040-MNRTF,0.546,1,Month-to-month,Fiber optic,No,71.1,Onboarding call
+8981-FJGLA,0.546,11,Month-to-month,Fiber optic,No,78.0,Onboarding call
+0114-PEGZZ,0.545,33,Month-to-month,Fiber optic,No,107.55,Offer annual contract
+6652-YFFJO,0.545,11,Month-to-month,DSL,No,64.9,Onboarding call
+7855-DIWPO,0.545,21,Month-to-month,Fiber optic,No,68.65,Offer annual contract
+1769-GRUIK,0.544,18,Month-to-month,Fiber optic,No,71.1,Offer annual contract
+4581-LNWUM,0.544,13,Month-to-month,DSL,No,49.15,Offer annual contract
+7924-GJZFI,0.543,25,Month-to-month,Fiber optic,No,69.3,Offer annual contract
+8456-QDAVC,0.543,19,Month-to-month,Fiber optic,No,78.7,Offer annual contract
+0899-LIIBW,0.543,34,Month-to-month,Fiber optic,No,100.85,Offer annual contract
+2823-LKABH,0.542,18,Month-to-month,Fiber optic,Yes,95.05,Offer annual contract
+1746-TGTWV,0.542,1,Month-to-month,Fiber optic,No,75.35,Onboarding call
+0221-WMXNQ,0.542,4,Month-to-month,Fiber optic,No,75.35,Onboarding call
+2027-CWDNU,0.542,18,Month-to-month,Fiber optic,Yes,85.6,Offer annual contract
+8778-LMWTJ,0.541,9,Month-to-month,Fiber optic,No,74.85,Onboarding call
+4998-IKFSE,0.54,30,Month-to-month,Fiber optic,No,100.45,Offer annual contract
+5857-TYBCJ,0.54,44,Month-to-month,Fiber optic,No,89.2,Offer annual contract
+7018-WBJNK,0.539,13,Month-to-month,Fiber optic,No,78.3,Offer annual contract
+0581-MDMPW,0.538,24,Month-to-month,Fiber optic,No,88.95,Offer annual contract
+5626-MGTUK,0.538,20,Month-to-month,Fiber optic,No,89.1,Offer annual contract
+6034-YMTOB,0.537,5,Month-to-month,Fiber optic,Yes,75.65,Onboarding call
+2916-BQZLN,0.537,19,Month-to-month,Fiber optic,No,84.75,Offer annual contract
+2252-ISRNH,0.537,9,One year,Fiber optic,No,90.35,Onboarding call
+9971-ZWPBF,0.536,34,Month-to-month,Fiber optic,Yes,108.9,Offer annual contract
+3717-OEAUQ,0.535,2,Month-to-month,Fiber optic,No,70.7,Onboarding call
+8563-OYMQY,0.535,17,Month-to-month,Fiber optic,No,90.95,Offer annual contract
+8543-MSDMF,0.535,3,Month-to-month,DSL,No,77.4,Onboarding call
+9979-RGMZT,0.535,7,One year,Fiber optic,No,94.05,Onboarding call
+0434-CSFON,0.534,47,Month-to-month,Fiber optic,No,100.5,Offer annual contract
+5453-AXEPF,0.534,17,Month-to-month,Fiber optic,No,80.5,Offer annual contract
+5482-VXSXJ,0.534,22,Month-to-month,Fiber optic,No,93.2,Offer annual contract
+8903-WMRNW,0.534,15,Month-to-month,Fiber optic,No,101.75,Offer annual contract
+8990-ZXLSU,0.534,9,Month-to-month,Fiber optic,No,69.05,Onboarding call
+0570-BFQHT,0.534,9,Month-to-month,Fiber optic,No,80.55,Onboarding call
+4619-EVPHY,0.533,20,One year,Fiber optic,No,91.0,Offer tech support trial
+8486-AYEQH,0.533,31,Month-to-month,Fiber optic,No,76.05,Offer annual contract
+9904-EHEVJ,0.533,32,Month-to-month,Fiber optic,No,91.35,Offer annual contract
+6260-ONULR,0.533,1,Month-to-month,DSL,No,62.8,Onboarding call
+4741-WWJQZ,0.532,2,Month-to-month,Fiber optic,Yes,80.15,Onboarding call
+6557-BZXLQ,0.532,16,Month-to-month,Fiber optic,No,69.65,Offer annual contract
+7895-VONWT,0.532,25,Month-to-month,DSL,No,48.25,Offer annual contract
+9518-XXBXE,0.532,10,Month-to-month,Fiber optic,No,75.3,Onboarding call
+6994-KERXL,0.532,4,Month-to-month,DSL,No,55.9,Onboarding call
+0988-JRWWP,0.531,3,Month-to-month,DSL,No,54.2,Onboarding call
+7020-OZKXZ,0.531,9,Month-to-month,Fiber optic,No,75.5,Onboarding call
+0428-IKYCP,0.531,22,Month-to-month,Fiber optic,No,87.0,Offer annual contract
+8445-DNBAE,0.531,1,Month-to-month,DSL,No,50.05,Onboarding call
+0224-RLWWD,0.53,2,Month-to-month,DSL,No,44.3,Onboarding call
+8120-JDCAM,0.529,4,Month-to-month,Fiber optic,No,69.55,Onboarding call
+5226-NOZFC,0.529,26,Month-to-month,Fiber optic,No,85.75,Offer annual contract
+8584-KMVXD,0.529,8,Month-to-month,Fiber optic,No,75.6,Onboarding call
+4360-PNRQB,0.529,18,Month-to-month,Fiber optic,No,75.6,Offer annual contract
+2203-GHNWN,0.527,24,Month-to-month,Fiber optic,No,79.65,Offer annual contract
+5215-LNLDJ,0.526,7,Month-to-month,DSL,No,24.7,Onboarding call
+1608-GMEWB,0.526,45,Month-to-month,Fiber optic,No,93.9,Offer annual contract
+7176-WIONM,0.526,12,Month-to-month,DSL,No,49.85,Onboarding call
+1845-CSBRZ,0.526,22,Month-to-month,Fiber optic,No,85.35,Offer annual contract
+5543-QDCRY,0.525,4,Month-to-month,DSL,No,56.4,Onboarding call
+1335-NTIUC,0.525,9,Month-to-month,DSL,No,24.95,Onboarding call
+9522-BNTHX,0.525,34,Month-to-month,DSL,No,56.25,Offer annual contract
+8404-GFGCZ,0.524,4,Month-to-month,DSL,No,65.6,Onboarding call
+3955-JBZZM,0.524,20,Month-to-month,Fiber optic,No,78.8,Offer annual contract
+5606-AMZBO,0.524,10,Month-to-month,Fiber optic,No,78.15,Onboarding call
+6481-ESCNL,0.523,29,Month-to-month,Fiber optic,No,100.55,Offer annual contract
+2832-KJCRD,0.523,38,Month-to-month,Fiber optic,Yes,103.65,Offer annual contract
+0082-OQIQY,0.523,29,Month-to-month,Fiber optic,Yes,94.2,Offer annual contract
+5950-AAAGJ,0.522,18,Month-to-month,Fiber optic,No,84.3,Offer annual contract
+5119-KEPFY,0.522,36,Month-to-month,Fiber optic,No,95.0,Offer annual contract
+6778-YSNIH,0.522,2,Month-to-month,DSL,No,59.0,Onboarding call
+4238-JSSWH,0.521,35,Month-to-month,Fiber optic,No,102.05,Offer annual contract
+1391-UBDAR,0.52,11,Month-to-month,Fiber optic,No,72.9,Onboarding call
+2800-QQUSO,0.519,42,Month-to-month,Fiber optic,Yes,100.3,Offer annual contract
+9842-EFSYY,0.519,4,Month-to-month,DSL,No,57.2,Onboarding call
+4195-NZGTA,0.516,1,Month-to-month,DSL,No,25.25,Onboarding call
+8903-XEBGX,0.516,2,Month-to-month,DSL,No,55.3,Onboarding call
+9800-ONTFE,0.515,22,Month-to-month,Fiber optic,No,75.8,Offer annual contract
+9274-UARKJ,0.515,15,Month-to-month,Fiber optic,No,83.2,Offer annual contract
+7181-OQCUT,0.515,21,Month-to-month,Fiber optic,No,103.85,Offer annual contract
+3312-UUMZW,0.514,32,Month-to-month,Fiber optic,No,98.85,Offer annual contract
+2501-XWWTZ,0.514,11,Month-to-month,Fiber optic,No,70.2,Onboarding call
+9508-ILZDG,0.513,34,Month-to-month,Fiber optic,Yes,96.35,Offer annual contract
+0141-YEAYS,0.513,27,Month-to-month,Fiber optic,No,86.45,Offer annual contract
+0682-USIXD,0.513,21,Month-to-month,Fiber optic,Yes,86.05,Offer annual contract
+1452-KIOVK,0.513,22,Month-to-month,Fiber optic,No,89.1,Offer annual contract
+7562-UXTPG,0.512,13,Month-to-month,Fiber optic,No,70.15,Offer annual contract
+5122-CYFXA,0.512,3,Month-to-month,DSL,Yes,75.3,Onboarding call
+5439-WIKXB,0.512,41,Month-to-month,Fiber optic,No,94.55,Offer annual contract
+3312-ZWLGF,0.512,29,Month-to-month,Fiber optic,Yes,79.3,Offer annual contract
+7318-EIVKO,0.512,8,Month-to-month,DSL,No,59.25,Onboarding call
+5022-JNQEQ,0.511,9,Month-to-month,Fiber optic,Yes,75.85,Onboarding call
+5960-MVTUK,0.511,3,Month-to-month,DSL,Yes,29.75,Onboarding call
+4690-PKDQG,0.51,42,Month-to-month,Fiber optic,No,95.55,Offer annual contract
+1100-DDVRV,0.51,17,Month-to-month,DSL,No,49.8,Offer annual contract
+6599-SFQVE,0.51,6,Month-to-month,DSL,No,55.0,Onboarding call
+4367-NHWMM,0.51,1,Month-to-month,DSL,No,24.9,Onboarding call
+3665-JATSN,0.51,19,Month-to-month,DSL,No,39.7,Offer annual contract
+3071-VBYPO,0.508,3,Month-to-month,Fiber optic,No,89.85,Onboarding call
+7892-QVYKW,0.508,23,Month-to-month,Fiber optic,No,85.6,Offer annual contract
+7268-IGMFD,0.507,18,Month-to-month,Fiber optic,Yes,93.9,Offer annual contract
+4236-UJPWO,0.507,2,Month-to-month,DSL,No,24.5,Onboarding call
+8212-DJRCH,0.506,5,Month-to-month,Fiber optic,No,90.35,Onboarding call
+7586-ZATGZ,0.506,40,Month-to-month,Fiber optic,No,84.9,Offer annual contract
+4257-GAESD,0.506,6,Month-to-month,DSL,No,45.0,Onboarding call
+3587-PMCOY,0.505,10,One year,Fiber optic,No,98.9,Onboarding call
+1194-HVAIF,0.505,27,Month-to-month,Fiber optic,No,95.0,Offer annual contract
+7901-HXJVA,0.504,14,Month-to-month,Fiber optic,No,76.45,Offer annual contract
+0564-MUUQK,0.503,20,Month-to-month,Fiber optic,Yes,95.5,Offer annual contract
+6458-CYIDZ,0.503,5,Month-to-month,Fiber optic,No,80.7,Onboarding call
+9885-AIBVB,0.503,29,Month-to-month,Fiber optic,No,85.8,Offer annual contract
+7978-DKUQH,0.503,25,Month-to-month,Fiber optic,No,74.6,Offer annual contract
+5153-RTHKF,0.503,34,Month-to-month,Fiber optic,No,85.35,Offer annual contract
+2694-CIUMO,0.502,12,Month-to-month,Fiber optic,Yes,79.55,Onboarding call
+7537-RBWEA,0.502,1,Month-to-month,DSL,No,25.15,Onboarding call
+4718-DHSMV,0.502,11,Month-to-month,DSL,No,35.8,Onboarding call
+4828-FAZPK,0.502,16,Month-to-month,Fiber optic,No,79.95,Offer annual contract
+8012-SOUDQ,0.502,43,Month-to-month,Fiber optic,No,90.25,Offer annual contract
+3167-SNQPL,0.501,38,Month-to-month,Fiber optic,No,101.15,Offer annual contract
+6212-ATMLK,0.501,50,Month-to-month,Fiber optic,No,95.7,Offer annual contract
+2495-KZNFB,0.501,33,Month-to-month,Fiber optic,No,90.65,Offer annual contract
+9643-AVVWI,0.501,3,Month-to-month,Fiber optic,Yes,80.0,Onboarding call
+2672-TGEFF,0.501,37,Month-to-month,Fiber optic,No,88.8,Offer annual contract
+6486-LHTMA,0.501,31,One year,Fiber optic,No,90.7,Offer tech support trial
+5222-IMUKT,0.5,32,Month-to-month,Fiber optic,No,91.05,Offer annual contract
+7901-TBKJX,0.5,56,Month-to-month,Fiber optic,No,101.05,Offer annual contract
+2911-WDXMV,0.5,18,Month-to-month,Fiber optic,No,80.55,Offer annual contract

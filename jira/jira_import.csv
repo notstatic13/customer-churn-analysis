@@ -1,0 +1,48 @@
+Issue Id,Parent Id,Issue Type,Summary,Description,Story Points,Sprint
+1,,Epic,Churn reduction programme,Test retention actions and track churn.,,
+2,1,Story,Weekly high-risk list,"As a retention manager, I want a weekly list of high-risk customers so that I can contact them.
+
+Acceptance criteria:
+- List shows ID, probability, charges and action
+- Sorted by probability
+- Excludes churned customers",5,Sprint 1
+3,1,Story,Churn KPI dashboard,"As a retention manager, I want churn rate and revenue at risk on one page so that I can track the baseline.
+
+Acceptance criteria:
+- Values match the KPI specification
+- Slicers update the cards",5,Sprint 1
+4,1,Story,Driver breakdown,"As a marketing analyst, I want churn by contract, service, payment method and tenure so that I can choose whom to target.
+
+Acceptance criteria:
+- Four charts with slicers
+- Customer counts in tooltips",3,Sprint 1
+5,1,Story,Annual contract offer,"As a marketing manager, I want an offer for month-to-month customers so that more of them commit for a year.
+
+Acceptance criteria:
+- Offer cost approved by finance
+- Random control group defined",5,Sprint 1
+6,1,Story,Onboarding call script,"As a customer support lead, I want a first-year onboarding script so that agents resolve early problems.
+
+Acceptance criteria:
+- Covers weeks 1, 4 and 12
+- Call outcome is recorded",3,Sprint 1
+7,1,Story,Tech support trial,"As a customer support lead, I want to offer a 3-month tech support trial so that we can test whether it lowers churn.
+
+Acceptance criteria:
+- Eligibility: internet without tech support
+- Control group defined",5,
+8,1,Story,Record churn reasons,"As a customer support lead, I want a reason captured at cancellation so that we learn why people leave.
+
+Acceptance criteria:
+- Reason is mandatory
+- Fixed list plus free text",3,
+9,1,Story,Offer cost report,"As a finance analyst, I want incentive cost against retained charges so that I can judge each test.
+
+Acceptance criteria:
+- Monthly, per offer
+- Compares with control group",5,
+10,1,Story,Fiber churn investigation,"As a retention manager, I want an investigation of fiber optic churn so that we can address its causes.
+
+Acceptance criteria:
+- Price and fault data reviewed
+- Findings and next action documented",8,
